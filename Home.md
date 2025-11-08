@@ -1,4 +1,4 @@
-Welcome to the pronto-events wiki!
+Welcome to the pickMe wiki!
 # Members:
 
 | CCID          | Github Username |
