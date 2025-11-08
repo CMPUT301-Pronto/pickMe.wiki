@@ -1,3 +1,3 @@
 
 
-![alt](https://github.com/user-attachments/assets/16072600-41ca-42bc-9c27-8810a8118fd6)
+<img width="7572" height="3259" alt="CMPUT301_UML drawio" src="https://github.com/user-attachments/assets/b0bb2bba-432f-43b5-87b5-72c13bc5e429" />
