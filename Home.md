@@ -17,7 +17,7 @@ Welcome to the pickMe wiki!
 - Part2
   
 - Part3
-  - [UI Mockups and StoryBoard](https://github.com/CMPUT301-Pronto/pickMe/wiki/StoryBoard)
+  - [UI Mockups and StoryBoard (old)](https://github.com/CMPUT301-Pronto/pronto-events/wiki/StoryBoard)
   - [Backlog](https://github.com/CMPUT301-Pronto/pronto-events/issues)
   - [CRC Cards](https://github.com/CMPUT301-Pronto/pickMe/wiki/CRC-Cards)
   
