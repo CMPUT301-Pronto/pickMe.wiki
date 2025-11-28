@@ -1,6 +1,6 @@
-updated Nov 20th meeting
+updated for Nov 27th Final meeting
 
-[Cmput 301 Project Meeting Notes.txt](https://github.com/user-attachments/files/23666354/Cmput.301.Project.Meeting.Notes.txt)
+[Cmput301 Project Meeting Notes.pdf](https://github.com/user-attachments/files/23812102/Cmput.301.Project.Meeting.Notes.pdf)
 
 
 Meeting Minutes/sprint planning Part 3
