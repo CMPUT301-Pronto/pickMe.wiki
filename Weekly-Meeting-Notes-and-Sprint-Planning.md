@@ -1,4 +1,4 @@
-updated for Nov 27th Final meeting
+updated for Nov 27th Final meeting - Jayden (notetaker)
 
 [Cmput301 Project Meeting Notes.pdf](https://github.com/user-attachments/files/23812102/Cmput.301.Project.Meeting.Notes.pdf)
 
