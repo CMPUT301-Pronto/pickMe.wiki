@@ -12,17 +12,15 @@ Welcome to the pickMe wiki!
 
 # Project Milestones
 
-- Part1
-
 - Part2
-  
+   - [UI Mockups and StoryBoard (old)](https://github.com/CMPUT301-Pronto/pronto-events/wiki/StoryBoard)
 - Part3
-  - [UI Mockups and StoryBoard (old)](https://github.com/CMPUT301-Pronto/pronto-events/wiki/StoryBoard)
   - [Backlog](https://github.com/CMPUT301-Pronto/pronto-events/issues)
   - [CRC Cards](https://github.com/CMPUT301-Pronto/pickMe/wiki/CRC-Cards)
-  
-- Part4
   - [UI Mockups and StoryBoard](https://github.com/CMPUT301-Pronto/pickMe/wiki/StoryBoard)
   - [UML](https://github.com/CMPUT301-Pronto/pickMe/wiki/UML)
-  - [Backlog](https://github.com/orgs/CMPUT301-Pronto/projects/1)
   - [Sprint Planning and Project Meetings](https://github.com/CMPUT301-Pronto/pickMe/wiki/Weekly-Meeting-Notes)
+- Part4
+  - [UML](https://github.com/CMPUT301-Pronto/pickMe/wiki/UML)
+  - [Backlog](https://github.com/orgs/CMPUT301-Pronto/projects/1)
+  
