@@ -26,3 +26,4 @@ Welcome to the pickMe wiki!
   - [UML](https://github.com/CMPUT301-Pronto/pickMe/wiki/UML-Part-4)
   - [Backlog](https://github.com/orgs/CMPUT301-Pronto/projects/1)
   - [UI Mockups and Storyboard](https://github.com/CMPUT301-Pronto/pickMe/wiki/UI-Screens-and-Storyboards-ver-part-4)
+  - [Meeting Notes, and part 4 meeting minutes](https://github.com/CMPUT301-Pronto/pickMe/wiki/_new)
