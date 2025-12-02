@@ -1,1 +1,0 @@
-[Meeting Minutes and Meeting Notes](https://github.com/CMPUT301-Pronto/pickMe/wiki/Cmput-301-Project-Final-Meeting-notes-and-Meeting-minutes--Contributions)
